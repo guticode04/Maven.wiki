@@ -12,7 +12,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-## Tracks
+## `Tracks`
 
 | Column Name     | Data Type | Details                        |
 |-----------------|-----------|--------------------------------|
@@ -24,7 +24,7 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-## Annotations
+## `Annotations`
 
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
@@ -35,7 +35,7 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-## Comments
+## `Comments`
 
 | Column Name     | Data Type | Details                        |
 |-----------------|-----------|--------------------------------|
@@ -46,5 +46,5 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-## Upvotes
+## `Upvotes`
 
