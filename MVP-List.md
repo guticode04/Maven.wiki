@@ -19,15 +19,16 @@ Maven, a Genius clone, is a music knowledge application where users can annotate
  * Logged in users can remove the annotation
  * Logged in users can edit annotation
 
-## 5. Comments (03/09/2020, 2 days) CRUD
+## 5. Artists/Albums (03/09/2020, 1 days)
+ * Users can view albums
+ * Users can view artist
+ * Logged in users can add tracks to albums
+
+
+## 6. Comments (03/10/2020, 2 days) CRUD
  * Users can view comments
  * Logged in users can comment on tracks
  * Logged in users can comment on annotations
  * Logged in users can add/edit/delete comments
-
-## 6. Upvotes (03/11/2020, 1 day)
- * Logged in users can upvote/downvote tracks
- * Logged in users can upvote/downvote annotations
- * Logged in users can upvote/downvote comments
 
 ## 7. Production README (03/12/2020, 1 day)
