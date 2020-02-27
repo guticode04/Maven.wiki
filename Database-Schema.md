@@ -75,12 +75,12 @@
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key, indexed |
 | `name`       | string    | not null                       |
-| `track_id`   | integer   | not null, foreign key, indexed |
+| `album_id`   | integer   | not null, foreign key, indexed |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 * index `artist_id`
-* `track_id` references `tracks` table
+* `album_id` references `albums` table
 * index on `track_id`
 
 ## Albums
