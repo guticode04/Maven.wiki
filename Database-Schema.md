@@ -23,14 +23,14 @@
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key, indexed |
 | `title`         | string    | not null                       |
-| `artist_id`     | integer   | not null, foreign key, indexed |
+| `album_id`      | integer   | not null, foreign key, indexed |
 | `annotation_id` | integer   | not null, foreign key, indexed |
 | `comment_id`    | integer   | not null, foreign key, indexed |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
 * index `track_id`
-* `artist_id` references `artists` table
+* `album_id` references `albums` table
 * index on `artist_id`
 * `annotation_id` references `annotations` table
 * index on `annotation_id`
@@ -81,4 +81,21 @@
 
 * index `artist_id`
 * `track_id` references `tracks` table
+* index on `track_id`
+
+## Albums
+
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key, indexed |
+| `title`      | string    | not null                       |
+| `artist_id`  | integer   | not null, foreign key, indexed |
+| `track_id`   | integer   | not null, foreign key, indexed |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index `artist_id`
+* `artist_id` references `artists` table 
+* `track_id` references `tracks` table
+* index on `artist_id`
 * index on `track_id`
