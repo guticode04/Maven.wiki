@@ -31,43 +31,43 @@
         id: 1,
         title: 'Straight Into the Fire',
         album_id: 1,
-        annotation_id: 2,
-        comment_id: 4,
+        annotationIds: [2],
+        commentIds: [4],
       },
       2: {
         id: 2,
         title: 'Shoop',
         album_id: 2
-        annotation_id: 4,
-        comment_id: 2,
+        annotationIds: [4],
+        commentIds: [2],
       },
       3: {
         id: 3,
         title: 'Bohemian Rhapsody',
         album_id: 3
-        annotation_id: 3,
-        comment_id: 1,
+        annotationIds: [3],
+        commentIds: [1],
       },
       4: {
         id: 4,
         title: 'Note to Self',
         album_id: 4
-        annotation_id: 1,
-        comment_id: 6,
+        annotationIds: [1],
+        commentIds: [6],
       },
       5: {
         id: 5,
         title: 'No Role Modelz',
         album_id: 5
-        annotation_id: 5,
-        comment_id: 3,
+        annotationIds: [5],
+        commentIds: [3],
       }
       6: {
         id: 6,
         title: 'Break Free',
         album_id: 6
-        annotation_id: 6,
-        comment_id: 5,
+        annotationIds: [6],
+        commentIds: [5],
       }
     },
     annotations: {
@@ -109,25 +109,25 @@
         id: 1,
         title: True Colors,
         artist_id: 1,
-        track_id: 1,
+        trackIds: [1],
       },
       2: {
         id: 2,
         title: Forest Hills Drive,
         artist_id: 2,
-        track_id: 4,
+        trackIds: [4],
       }
     }
     Artists: {
       1: {
         id: 1,
         name: Zedd,
-        album_id: 1,
+        albumIds: [1],
       },
       2: {
         id: 2,
         name: J Cole,
-        album_id: 2,
+        albumIds: [2],
       }
     }
   },
