@@ -35,7 +35,7 @@
 
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key, indexed |
+| `id`         | integer   | not null, primary key          |
 | `body`       | text      | not null                       |
 | `user_id`    | integer   | not null, foreign key, indexed |
 | `track_id`   | integer   | not null, foreign key, indexed |
@@ -43,7 +43,6 @@
 | `updated_at` | datetime  | not null                       |
 
 * `user_id` references `users` table
-* index `annotation_id`
 * index on `user_id`
 * `track_id` references `tracks` table
 * index on `track_id`
@@ -67,12 +66,11 @@
 
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key, indexed |
+| `id`         | integer   | not null, primary key          |
 | `name`       | string    | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* index `artist_id`
 
 ## Albums
 
