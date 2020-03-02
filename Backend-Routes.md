@@ -31,13 +31,13 @@
 
 ### `Annotations`
 
-* `GET /api/tracks/:id/annotations/:id`
-  * returns annotation
+* `GET /api/tracks/:id/annotations`
+  * returns annotations
 * `POST /api/tracks/:id/annotations`
   * create new annotation
-* `PATCH api/tracks/:id/annotations/:id`
+* `PATCH api/annotations/:id`
   * edit annotation
-* `DELETE /api/tracks/:id/annotations/:id`
+* `DELETE /api/annotations/:id`
   * delete annotation
 
 ### `Comments`
@@ -50,9 +50,9 @@
   * post comment to track
 * `POST /api/annotations/:id/comments`
   * post comment to annotation
-* `DELETE /api/tracks/:id/comments/:id`
+* `DELETE /api/comments/:id`
   * delete track page comment
-* `DELETE /api/annotations/:id/comments/:id`
+* `DELETE /api/comments/:id`
   * delete annotation comment
 
 ### `Artist`
@@ -61,6 +61,8 @@
   * returns artists
 * `GET /api/artists/:id`
   * returns single artist
+* `GET /api/artists/:id/tracks`
+  * returns all tracks by artist
 * `POST /api/artists`
   * add new artist
 * `PATCH /api/artists/:id`
@@ -73,7 +75,9 @@
 * `GET /api/albums`
   * returns albums
 * `GET /api/albums/:id`
-  * retrieve single album
+  * returns a single album
+* `GET /api/albums/:id/tracks`
+  * returns all tracks for album
 * `POST /api/albums`
   * add an album
 * `PATCH /api/albums/:id`
