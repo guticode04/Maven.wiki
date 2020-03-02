@@ -17,19 +17,21 @@ The following routes, defined in `App`, will render between `HeaderNav` and `Foo
 * `/signup`
   * `SignUpForm`
 
-* `/:trackName`
+* `/tracks/:track_id`
   * `TrackHeader`
   * `Lyrics`
   * `AnnotationSidebar`
   * `CommentsList`
   * `CommentsListItem`
+  * `AnnotationForm`
+  * `AnnotationEditForm`
 
 * `/users/:username`
   * `Profile`
 
 * `/new`
-  * `SongForm`
+  * `TrackForm`
 
-* `/:trackName/edit`
+* `/tracks/:track_id/edit`
   * `TrackForm`
   * `EditTrackForm`
