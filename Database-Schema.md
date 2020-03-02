@@ -79,11 +79,8 @@
 | `id`         | integer   | not null, primary key, indexed |
 | `title`      | string    | not null                       |
 | `artist_id`  | integer   | not null, foreign key, indexed |
-| `track_id`   | integer   | not null, foreign key          |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 * index `artist_id`
 * `artist_id` references `artists` table 
-* `track_id` references `tracks` table
-* index on `artist_id`
