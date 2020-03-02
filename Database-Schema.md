@@ -30,6 +30,8 @@
 
 * `artist_id` references `artist` table
 * index on `artist_id`
+* `album_id` references `albums` table
+* index on `album_id`
 
 ## `Annotations`
 
