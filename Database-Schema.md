@@ -28,7 +28,7 @@
 | `updated_at`    | datetime  | not null                       |
 
 
-* `album_id` references `albums` table
+* `artist_id` references `artist` table
 * index on `artist_id`
 
 ## `Annotations`
